@@ -22,18 +22,18 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.129.0",
-    "@deepgram/sdk": "^5.13.0",
+    "@deepgram/sdk": "^5.23.0",
     "@hearth/core": "workspace:*",
     "@hearth/db": "workspace:*",
-    "@supabase/supabase-js": "^2.117.2",
-    "mammoth": "^1.13.0",
-    "marked": "^18.1.0",
-    "pg-boss": "^12.35.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "mammoth": "^1.13.1",
+    "marked": "^18.4.1",
+    "pg-boss": "^12.41.0",
     "unpdf": "^1.8.1",
-    "ws": "^8.22.0"
+    "ws": "^8.23.2"
   },
   "devDependencies": {
-    "@types/ws": "^8.18.1",
+    "@types/ws": "^8.18.2",
     "dotenv-cli": "^11.0.0",
     "tsx": "^4.23.15",
     "vitest": "^5.0.2"
