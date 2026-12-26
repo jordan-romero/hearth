@@ -17,17 +17,17 @@
     "@hearth/agents": "workspace:*",
     "@hearth/core": "workspace:*",
     "@hearth/db": "workspace:*",
-    "discord.js": "^14.27.0",
+    "discord.js": "^14.28.1",
     "libsodium-wrappers": "^0.8.4",
     "opusscript": "^0.1.1",
     "prism-media": "^1.3.5",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
     "dotenv-cli": "^11.0.0",
     "vitest": "^5.0.2"
   },
   "optionalDependencies": {
-    "@discordjs/opus": "^0.10.0"
+    "@discordjs/opus": "^0.11.0"
   }
 }
